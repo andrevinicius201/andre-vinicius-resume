@@ -35,7 +35,7 @@ const skillsData = [
     },
     {
         category: "AI and ML",
-        skillList: "Generative AI usage through hubs such as Amazon Bedrock and purpose-built ML services (Amazon Personalize, Rekognition, Comprehend, Polly, Transcribe, Textract)",  
+        skillList: "Design and implementation of RAG solutions with vector databases and semantic/hybrid search (Amazon OpenSearch, Amazon Kendra). LLM integration and orchestration with Amazon Bedrock and OpenAI APIs, AI agents (Amazon AgentCore, MCP), prompt engineering and evaluation of non-deterministic systems. Purpose-built ML services (Rekognition, Comprehend, Polly, Transcribe, Textract). Contact centers with Amazon Connect",  
         techImages: ["bedrock.png", "rekognition.jpg"]
     },
 ]

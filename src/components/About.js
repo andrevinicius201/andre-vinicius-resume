@@ -6,19 +6,20 @@ export default function About() {
           <h1 className="text-5xl font-extrabold leading-[0.95] tracking-tight md:text-7xl">
             André Vinícius
           </h1>
-          <p className="mt-4 text-xl font-medium text-accent md:text-2xl">Back-end software engineer</p>
+          <p className="mt-4 text-xl font-medium text-accent md:text-2xl">Cloud Software Architect</p>
 
           <div className="mt-8 space-y-4">
             <p className="prose-bio">
-              I work at <strong>Grupo Carrefour Brasil</strong> as a back-end engineer with{" "}
-              <strong>Node.js</strong> and <strong>Python (FastAPI)</strong>, designing, building and testing
-              the systems behind loyalty programs and discount coupon issuing.
+              I work at <strong>Caylent</strong> as a Cloud Software Architect, validated as an{" "}
+              <strong>AWS Partner Forward Deployed Engineer (Advanced)</strong> and <strong>4x Claude certified</strong>.
+              I design and deliver <strong>generative AI</strong> and cloud-native systems for clients in energy,
+              aviation, life sciences and other industries.
             </p>
             <p className="prose-bio">
-              With a strong background in <strong>AWS</strong> and <strong>GCP</strong>, I build cloud
-              applications for the web. My focus areas are cloud, microservices and serverless, always applying
-              industry-standard integration patterns. Outside of work, I look for new things to explore and
-              ways to automate daily tasks.
+              My background spans <strong>AWS</strong> (Solutions Architect, 12 certifications), <strong>GCP</strong> and
+              back-end engineering with <strong>Node.js</strong> and <strong>Python</strong>. I focus on GenAI and RAG,
+              agents, contact centers, microservices and serverless, always applying industry-standard integration
+              patterns.
             </p>
           </div>
 

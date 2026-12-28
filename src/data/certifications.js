@@ -1,72 +1,36 @@
-export default [
-    {
-        id:3,
-        imgPath:"https://images.credly.com/size/680x680/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png",
-        description:"AWS Certified DevOps Engineer – Professional",
-        validationURL:"https://www.credly.com/badges/987518de-8541-4ef5-9120-f010a51a2028/linked_in_profile"
-    },
-    {
-        id:2,
-        imgPath:"https://images.credly.com/size/680x680/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png",
-        description:"AWS Certified Solutions Architect – Professional",
-        validationURL:"https://www.credly.com/badges/234d7fb6-59f6-4c2b-9663-9869275624a5/linked_in_profile"
-    },
-    {
-        id:1,
-        imgPath:"https://images.credly.com/size/340x340/images/885d38e4-55c0-4c35-b4ed-694e2b26be6c/image.png",
-        description:"AWS Certified Database - Specialty",
-        validationURL:"https://www.credly.com/earner/earned/badge/b2179236-fd90-463e-a49b-add1a1bb3ecd"
-    },
-    
+const CERTMETRICS = "https://cp.certmetrics.com/amazon/en/public/verify/credential"
 
-
-    {
-        id:4,
-        imgPath:"https://images.credly.com/size/680x680/images/f0d3fbb9-bfa7-4017-9989-7bde8eaf42b1/image.png",
-        description:"AWS Certified SysOps Administrator – Associate",
-        validationURL:"https://www.credly.com/badges/44576c85-ffe6-4e99-afd4-93f21a98a912/linked_in_profile"
-    },
-    {
-        id:5,
-        imgPath:"https://images.credly.com/size/680x680/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png",
-        description:"AWS Certified Developer – Associate",
-        validationURL:"https://www.credly.com/badges/a7cf2b0f-6b6b-428f-811a-2bf641457d44/linked_in_profile"
-    },
-    {
-        id:6,
-        imgPath:"https://images.credly.com/size/680x680/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png",
-        description:"AWS Certified Solutions Architect – Associate",
-        validationURL:"https://www.credly.com/badges/5a14d771-1411-4a88-8974-416c5aa89b59/linked_in_profile"
-    },
-    {
-        id:7,
-        imgPath:"https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png",
-        description:"AWS Certified Cloud Practitioner",
-        validationURL:"https://www.credly.com/badges/bb78b4be-41c7-4b26-ba09-a6e935aa5e6f?source=linked_in_profile"
-    },
-    {
-        id:0,
-        imgPath:"https://images.credly.com/size/340x340/images/e07c6cc4-b737-4d7e-8ce8-66b6b7a60367/image.png",
-        description:"AWS - Serverless",
-        validationURL:"https://www.credly.com/earner/earned/badge/c2bb9131-9ae4-420c-894e-6d91a6026b45"
-    },
-    // {
-    //     id:7,
-    //     imgPath:"https://images.credly.com/size/680x680/images/b3f32b39-40ec-48d9-a7cf-7ffbbc3d5549/image.png",
-    //     description:"AWS Tech U Graduate",
-    //     validationURL:"https://www.credly.com/badges/b7d70c21-6904-4ac5-8dda-5519be71cba2/linked_in_profile"
-    // },
-    // {
-    //     id:8,
-    //     imgPath:"https://images.credly.com/size/680x680/images/ee35f7c5-696e-47ca-895c-960dfba108b3/image.png",
-    //     description:"AWS Partner: Cloud Economics Accreditation",
-    //     validationURL:"https://www.credly.com/earner/earned/badge/033453b7-9584-4925-a957-671d50a278d3"
-    // },
-    {
-        id:9,
-        imgPath:"https://images.credly.com/size/680x680/images/b870667f-00a3-48d7-b988-9c02b441b883/image.png",
-        description:"Well-Architected Proficient",
-        validationURL:"https://www.credly.com/earner/earned/badge/49c4f2fb-309d-47d6-9735-973840543281"
-    }
-    
+// Credentials from the resume without a Credly badge
+const resumeOnly = [
+    { id:"fde-adv", description:"AWS Partner: Forward Deployed Engineer (FDE) – Advanced", issued:"Nov 2026" },
+    { id:"fde-val", description:"AWS Partner: Forward Deployed Engineer (FDE) – Validated", issued:"Nov 2026" },
+    { id:"cca-pro", description:"Claude Certified Architect: Professional", issued:"Aug 2026" },
+    { id:"cca-found", description:"Claude Certified Architect: Foundations", issued:"Jun 2026" },
+    { id:"ccd-found", description:"Claude Certified Developer: Foundations", issued:"Aug 2026" },
+    { id:"cca-assoc", description:"Claude Certified Associate: Foundations", issued:"Aug 2026" },
 ]
+
+// Active badges from https://www.credly.com/users/andre-vinicius-dos-santos
+const credly = [
+    { id:"42661a9a-850a-49f5-8c8c-678781068ef5", description:"AWS Certified DevOps Engineer – Professional", imgPath:"https://images.credly.com/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png", validationURL:"https://www.credly.com/badges/42661a9a-850a-49f5-8c8c-678781068ef5" },
+    { id:"907e93a5-1002-4e17-91ef-72219c911f92", description:"AWS Certified Generative AI Developer - Professional", imgPath:"https://images.credly.com/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob", validationURL:"https://www.credly.com/badges/907e93a5-1002-4e17-91ef-72219c911f92" },
+    { id:"c0504008-5d80-46df-830f-c25a544dac17", description:"AWS Certified Solutions Architect – Professional", imgPath:"https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png", validationURL:"https://www.credly.com/badges/c0504008-5d80-46df-830f-c25a544dac17" },
+    { id:"656b797f-c540-4047-93e5-0d917d3d3703", description:"AWS Certified Advanced Networking – Specialty", imgPath:"https://images.credly.com/images/4d08274f-64c1-495e-986b-3143f51b1371/image.png", validationURL:"https://www.credly.com/badges/656b797f-c540-4047-93e5-0d917d3d3703" },
+    { id:"2b696ba3-1c5e-45bd-8910-71fe6a6ca85f", description:"AWS Certified Machine Learning – Specialty", imgPath:"https://images.credly.com/images/778bde6c-ad1c-4312-ac33-2fa40d50a147/image.png", validationURL:"https://www.credly.com/badges/2b696ba3-1c5e-45bd-8910-71fe6a6ca85f" },
+    { id:"10588dbd-f07e-42ad-91cf-87fe786b4714", description:"AWS Certified Security – Specialty", imgPath:"https://images.credly.com/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png", validationURL:"https://www.credly.com/badges/10588dbd-f07e-42ad-91cf-87fe786b4714" },
+    { id:"18374c07-adb9-43df-9957-2d8acc3af3f9", description:"AWS Certified CloudOps Engineer – Associate", imgPath:"https://images.credly.com/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob", validationURL:"https://www.credly.com/badges/18374c07-adb9-43df-9957-2d8acc3af3f9" },
+    { id:"bf55747f-98ff-4d1b-8f40-d594e01e6dc6", description:"AWS Certified Data Engineer – Associate", imgPath:"https://images.credly.com/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png", validationURL:"https://www.credly.com/badges/bf55747f-98ff-4d1b-8f40-d594e01e6dc6" },
+    { id:"21d35690-704b-4009-a4a4-8c0caec152fc", description:"AWS Certified Developer – Associate", imgPath:"https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png", validationURL:"https://www.credly.com/badges/21d35690-704b-4009-a4a4-8c0caec152fc" },
+    { id:"e1efd964-11a2-40aa-ab30-fa63c6a03504", description:"AWS Certified Machine Learning Engineer – Associate", imgPath:"https://images.credly.com/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png", validationURL:"https://www.credly.com/badges/e1efd964-11a2-40aa-ab30-fa63c6a03504" },
+    { id:"02a64182-a32a-452b-b3aa-33a372185356", description:"AWS Certified Solutions Architect – Associate", imgPath:"https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png", validationURL:"https://www.credly.com/badges/02a64182-a32a-452b-b3aa-33a372185356" },
+    { id:"04722a50-518d-4eae-84a0-b146f24ddb7b", description:"AWS Certified SysOps Administrator – Associate", imgPath:"https://images.credly.com/images/f0d3fbb9-bfa7-4017-9989-7bde8eaf42b1/image.png", validationURL:"https://www.credly.com/badges/04722a50-518d-4eae-84a0-b146f24ddb7b" },
+    { id:"565a1ccd-fe65-4c1d-b97c-ce1b703f82c5", description:"AWS Certified AI Practitioner", imgPath:"https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png", validationURL:"https://www.credly.com/badges/565a1ccd-fe65-4c1d-b97c-ce1b703f82c5" },
+    { id:"cd2092c4-9a2c-4725-8c22-59f044489b1f", description:"AWS Certified Cloud Practitioner", imgPath:"https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png", validationURL:"https://www.credly.com/badges/cd2092c4-9a2c-4725-8c22-59f044489b1f" },
+    { id:"c9569226-e8b6-4b45-b33a-e5f23cf4de44", description:"AWS Agentic AI Demonstrated", imgPath:"https://images.credly.com/images/6f40bf38-1725-40d8-99a2-f6bb1bafec0e/blob", validationURL:"https://www.credly.com/badges/c9569226-e8b6-4b45-b33a-e5f23cf4de44" },
+    { id:"fc4b11db-dfaa-4d2a-89d9-5236f00072ec", description:"AWS Data Streaming Demonstrated", imgPath:"https://images.credly.com/images/6c76e6fe-d95c-46b1-a824-1effb29d2ae9/blob", validationURL:"https://www.credly.com/badges/fc4b11db-dfaa-4d2a-89d9-5236f00072ec" },
+    { id:"c2bb9131-9ae4-420c-894e-6d91a6026b45", description:"AWS Knowledge: Serverless - Training Badge", imgPath:"https://images.credly.com/images/0c20a5b7-b4e9-4c2f-8b68-342e00a85e05/blob", validationURL:"https://www.credly.com/badges/c2bb9131-9ae4-420c-894e-6d91a6026b45" },
+    { id:"6b21ae02-92e4-4151-9ee6-0e2d915d06c4", description:"AWS Securing Agent Identities Demonstrated", imgPath:"https://images.credly.com/images/d5137ca1-d9a1-4afb-b0da-82711fcb16e9/blob", validationURL:"https://www.credly.com/badges/6b21ae02-92e4-4151-9ee6-0e2d915d06c4" },
+    { id:"e41fdad5-822e-40bd-82ac-98b438c1b26a", description:"Well-Architected Proficient", imgPath:"https://images.credly.com/images/b870667f-00a3-48d7-b988-9c02b441b883/image.png", validationURL:"https://www.credly.com/badges/e41fdad5-822e-40bd-82ac-98b438c1b26a" },
+]
+
+export default [...resumeOnly, ...credly]
