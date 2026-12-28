@@ -2,18 +2,33 @@
 @tailwind components;
 @tailwind utilities;
 
-.company-logo {
-    max-width: 150px;
-    max-height: 150px;
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+  :focus-visible { outline: 2px solid #1B45C9; outline-offset: 3px; border-radius: 4px; }
 }
 
-
-.cert-logo {
-    max-width: 300px;
-    max-height: 300px;
+@layer components {
+  .prose-bio { @apply font-serif text-[1.1rem] leading-[1.75] text-muted; max-width: 62ch; }
+  .prose-bio strong { @apply font-semibold text-ink; }
+  .section-title { @apply text-3xl md:text-4xl font-bold tracking-tight; }
 }
 
-.menu-icon {
-    max-width: 32px;
-    max-height: 32px;
+/* Trace: single orchestrated moment — spans unfold left to right */
+.span-bar {
+  transform-origin: left center;
+  animation: span-in 700ms cubic-bezier(.2,.7,.2,1) both;
+  animation-delay: calc(var(--i) * 90ms + 150ms);
+}
+.span-study {
+  background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.55) 0 3px, transparent 3px 7px);
+}
+@keyframes span-in { from { transform: scaleX(0); opacity: 0; } to { transform: scaleX(1); opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .span-bar { animation: none; }
 }
