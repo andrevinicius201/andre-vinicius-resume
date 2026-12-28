@@ -16,7 +16,7 @@ export default function About() {
               aviation, life sciences and other industries.
             </p>
             <p className="prose-bio">
-              My background spans <strong>AWS</strong> (Solutions Architect, 12 certifications), <strong>GCP</strong> and
+              My background spans <strong>AWS</strong> (Solutions Architect, 12x certified), <strong>GCP</strong> and
               back-end engineering with <strong>Node.js</strong> and <strong>Python</strong>. I focus on GenAI and RAG,
               agents, contact centers, microservices and serverless, always applying industry-standard integration
               patterns.

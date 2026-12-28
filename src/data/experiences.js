@@ -2,7 +2,7 @@ const experienceData = [
     {
         kind: "work",
         title: "Caylent - Cloud Software Architect",
-        description: "Cloud Software Architect, validated as an AWS Partner Forward Deployed Engineer (FDE) at the Advanced level and 4x Claude certified. I design and deliver GenAI and cloud-native systems for clients in energy, aviation, life sciences and other industries. Highlights: an AI Ops agent on Amazon AgentCore Harness that turns Jira tickets into pull requests; a RAG-based flight operations assistant for United Airlines (Bedrock, OpenSearch, Kinesis); the Amazon Connect migration of ecoATM's contact center in five weeks with zero downtime (published as a Caylent case study); intelligent document processing for Consoliplex (Bedrock, Textract); a GenAI investor prospecting solution for Maxim Group; an enterprise knowledge chatbot with RBAC for Edwards Lifesciences; and the Brainbox ARIA GenAI HVAC management platform",
+        description: "Senior Cloud Software Engineer from August 2024, promoted to Cloud Software Architect in May 2026. Validated as an AWS Partner Forward Deployed Engineer (FDE) at the Advanced level and 4x Claude certified. I design and deliver GenAI and cloud-native systems for clients in energy, aviation, life sciences and other industries. Highlights: an AI Ops agent on Amazon AgentCore Harness that turns Jira tickets into pull requests; a RAG-based flight operations assistant for United Airlines (Bedrock, OpenSearch, Kinesis); the Amazon Connect migration of ecoATM's contact center in five weeks with zero downtime (published as a Caylent case study); intelligent document processing for Consoliplex (Bedrock, Textract); a GenAI investor prospecting solution for Maxim Group; an enterprise knowledge chatbot with RBAC for Edwards Lifesciences; and the Brainbox ARIA GenAI HVAC management platform (LangChain)",
         startDate: "August 2024",
         endDate: "Currently working here",
         imgPath: "img/caylent.svg"
@@ -12,7 +12,7 @@ const experienceData = [
         title: "Pontifícia Universidade Católica de Minas Gerais - Full Stack Web Development Specialization",
         description: "Post-graduation in full-stack web development. The specialization covered topics such as DevOps, software architecture, software testing, Agile methods, SQL and NoSQL databases, user experience and others",
         startDate: "March 2023",
-        endDate: "May 2024",
+        endDate: "September 2024",
         imgPath: "img/puc.png"
     },
     {
@@ -28,13 +28,13 @@ const experienceData = [
         title: "Amazon Web Services (AWS) - Solutions Architect",
         description: "Solutions Architect in the Cloud Solutions Center, focused on serverless, microservices, integration, event exchange and streaming architectures (API Gateway, Lambda, EventBridge, SNS and SQS). Active member of the Serverless Technical Field Community, author of a public lab module of the Amazon API Gateway Workshop, and speaker on cloud-native and serverless topics at Itaú Unibanco, Banco BTG and UFMS. Guided customers through architecture modernization and on-premises to cloud migrations, and built MVPs and automations such as a SOAP to REST conversion solution. Received the CSC SA top performer award (Q4 2023) and the best speaker award among Brazil's Solutions Architects (Q1 2023)",
         startDate: "May 2022",
-        endDate: "March 2024",
+        endDate: "February 2024",
         imgPath: "img/aws.png"
     },
     {
         kind: "work",
         title: "Itaú Unibanco - Software Engineer",
-        description: "Developed modern applications on-premises and on AWS, integrating distributed systems through APIs and Pub/Sub topics. Built and maintained ETL data engineering pipelines with AWS Glue, Lambda, API Gateway, Python, Apache Spark, S3 and SQL, and designed the communication jobs between on-premises platforms and the cloud (Storage Gateway). Worked with agile methodologies and took part in solution architecture definitions. Recognized with the PRAD high performance award for the regulatory capital calculation track",
+        description: "Contributed to the modernization of Regulatory Capital (BIS III) from on-premises to AWS. Developed modern applications on-premises and on AWS, integrating distributed systems through APIs and Pub/Sub topics. Built and maintained ETL data engineering pipelines with AWS Glue, Lambda, API Gateway, Python, Apache Spark, S3 and SQL, and designed the communication jobs between on-premises platforms and the cloud (Storage Gateway). Worked with agile methodologies and took part in solution architecture definitions. Recognized with the PRAD high performance award for the regulatory capital calculation track",
         startDate: "December 2020",
         endDate: "May 2022",
         imgPath: "img/itau.png"
